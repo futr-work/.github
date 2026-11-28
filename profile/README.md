@@ -1,20 +1,54 @@
-[![futr.work — Modular AI pods for your business. A voice receptionist answers a call, books an appointment, and sends the details to your team.](https://raw.githubusercontent.com/futr-work/.github/main/profile/business-pods.png)](https://futr.work/)
+[![futr.work — One fleet. Twelve AI pods for intake, sales, growth and operations.](https://raw.githubusercontent.com/futr-work/.github/main/profile/pod-fleet.png)](https://futr.work/pods)
 
-A customer calls about a leaking pipe. The **Voice Receptionist** asks what happened and books an available slot on your calendar. Your dispatcher gets the details in Slack. That’s how futr.work pods fit together. Each handles one job, and you choose which jobs to connect.
+<p align="center"><a href="https://futr.work/pods"><strong>Explore all 12 pods</strong></a> &nbsp; · &nbsp; <a href="https://futr.work/activity">See live activity</a> &nbsp; · &nbsp; <a href="https://futr.work/#pricing">Managed plans</a> &nbsp; · &nbsp; <a href="https://github.com/futr-work/factory-pods">Open-source toolkit</a></p>
 
-**[Try the interactive receptionist demo →](https://futr.work/#reception)** · [Browse the pod directory](https://futr.work/pods) · [See managed plans](https://futr.work/#pricing)
+## What work would you hand off?
 
-### Where does work get stuck?
+An unanswered inquiry, a deposit you’re still chasing, a checkout form that quietly broke. **Futr Work gives businesses a dedicated software worker, called a pod, for each of these jobs.** Run one on its own or connect several to the phones, calendars, payment tools, and team channels you already use.
 
-| When this happens | A pod can help |
+![How a pod works. A business event triggers a specific task and produces a result your team can act on.](https://raw.githubusercontent.com/futr-work/.github/main/profile/pod-workflow.png)
+
+## Find a pod for your team
+
+| Intake & customer conversations | What it does |
 | --- | --- |
-| The phone rings while everyone’s busy | [Voice Receptionist](https://futr.work/voice-receptionist) answers and books appointments. [Missed-Call Text-Back](https://futr.work/missed-call-textback) starts a text conversation when a call goes unanswered. |
-| A new inquiry sits in a web form | [Speed-to-Lead](https://futr.work/speed-to-lead) texts the prospect and connects them with a sales rep. |
-| Tomorrow’s appointments still need confirming | [No-Show Shield](https://futr.work/no-show-shield) lets customers confirm or reschedule by text. |
-| The job is finished and the invoice is open | [Text-to-Pay](https://futr.work/text-to-pay) sends a payment link and follows up by SMS. |
+| [Voice Receptionist](https://futr.work/voice-receptionist) | Answers callers’ questions and books appointments on your calendar. |
+| [Missed-Call Text-Back](https://futr.work/missed-call-textback) | Texts a caller when your line is busy and asks what they need. |
+| [Webchat-to-SMS](https://futr.work/webchat-to-sms) | Moves a website question into a text conversation the visitor can continue after leaving the page. |
 
-### Build your own pod
+| Sales & scheduling | What it does |
+| --- | --- |
+| [Speed-to-Lead](https://futr.work/speed-to-lead) | Responds to a new form inquiry and connects the prospect with a sales rep. |
+| [No-Show Shield](https://futr.work/no-show-shield) | Lets customers confirm or reschedule an appointment by replying to a text. |
+| [Database Reactivation](https://futr.work/database-reactivation) | Follows up with past inquiries and identifies people who are ready to book. |
 
-[**Factory Pods**](https://github.com/futr-work/factory-pods) is the open-source toolkit behind this GitHub organization. Start with a TypeScript worker, give it a task, and deploy it to your own Cloudflare account. Each pod keeps its own data in D1.
+| Marketing & visibility | What it does |
+| --- | --- |
+| [Content Creator & Growth](https://futr.work/content-creator) | Turns project wins into social posts and articles for your team to approve. |
+| [Google Review Booster](https://futr.work/review-booster) | Invites customers to review your business after a completed job or payment. |
+| [Authority SEO](https://futr.work/authority-seo) | Checks sitemaps and crawler access so your team can fix pages that search engines can’t reach. |
 
-[Get the starter template →](https://github.com/futr-work/factory-pods/tree/main/pods/starter) · [Explore a working website audit pod](https://github.com/futr-work/factory-pods/tree/main/pods/authority-seo)
+| Payments & operations | What it does |
+| --- | --- |
+| [Text-to-Pay & Deposit Collector](https://futr.work/text-to-pay) | Sends customers a mobile payment link for a deposit or outstanding invoice. |
+| [Checkout & Form Sentry](https://futr.work/checkout-sentry) | Tests checkout and lead forms, then alerts your team when a submission fails. |
+| [Model Governor](https://futr.work/model-governor) | Tracks AI usage and costs, and switches providers when a model hits a rate limit. |
+
+## See a pod at work
+
+Try a customer conversation in the [interactive simulator](https://futr.work/#reception). To see an operational pod running on Futr Work’s own site, open the [live crawler activity view](https://futr.work/activity).
+
+## Run it your way
+
+**For business teams.** Choose a managed pod for one workflow or a fleet for several. [Compare plans and hosting](https://futr.work/#pricing).
+
+**For developers.** [Factory Pods](https://github.com/futr-work/factory-pods) is the open-source TypeScript toolkit for building your own workers on Cloudflare. Scaffold a starter, install its dependencies, and run it locally:
+
+```sh
+npm create @futr-work/factory-pod@latest my-worker
+cd my-worker
+npm install
+npm run dev
+```
+
+[Browse reference implementations](https://github.com/futr-work/factory-pods/tree/main/pods) · [Read the pod contract](https://github.com/futr-work/factory-pods/blob/main/docs/pod-contract.md) · [View the catalog as JSON](https://futr.work/api/pods)
