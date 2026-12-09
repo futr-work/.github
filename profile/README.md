@@ -42,12 +42,13 @@ Try a customer conversation in the [interactive simulator](https://futr.work/#re
 
 **For business teams.** Choose a managed pod for one workflow or a fleet for several. [Compare plans and hosting](https://futr.work/#pricing).
 
-**For developers.** [Factory Pods](https://github.com/futr-work/factory-pods) is the open-source TypeScript toolkit for building your own workers on Cloudflare. Scaffold a starter, install its dependencies, and run it locally:
+**For developers.** [Factory Pods](https://github.com/futr-work/factory-pods) is the open-source TypeScript toolkit for building your own workers on Cloudflare. Scaffold a starter, install its dependencies, create its local database tables, and run it:
 
 ```sh
 npm create @futr-work/factory-pod@latest my-worker
 cd my-worker
 npm install
+npx wrangler d1 execute DB --local --file=schema.sql
 npm run dev
 ```
 
