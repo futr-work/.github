@@ -1,7 +1,5 @@
 [![futr.work: the front office that runs itself, for home service businesses](https://raw.githubusercontent.com/futr-work/.github/main/profile/hero.svg)](https://futr.work)
 
-Every call answered, booked, paid, reviewed and rebooked, on the phone number, calendar and Stripe account you already have.
-
 <p align="center"><a href="https://futr.work/#watch"><strong>Watch one job go through</strong></a> &nbsp; · &nbsp; <a href="https://futr.work/pods">See the parts</a> &nbsp; · &nbsp; <a href="https://futr.work/#pricing">Pricing</a> &nbsp; · &nbsp; <a href="https://github.com/futr-work/shipyard">Open source</a></p>
 
 ## One system, seven parts
@@ -10,15 +8,7 @@ Built for service and emergency trades with technicians in the home: HVAC, plumb
 
 [![The loop: Answered, Booked, Paid, Reviewed, Rebooked](https://raw.githubusercontent.com/futr-work/.github/main/profile/loop.svg)](https://futr.work/pods)
 
-| Stage | Part | What it does |
-| --- | --- | --- |
-| **Answered** | [Voice receptionist](https://futr.work/voice-receptionist) | Answers calls, qualifies the lead and books it on your calendar. |
-| | [Missed-call text-back](https://futr.work/missed-call-textback) | Texts the caller back when nobody can pick up. |
-| | [Website chat](https://futr.work/webchat-to-sms) | Moves a website question into a text conversation the visitor can continue later. |
-| **Booked** | [No-show shield](https://futr.work/no-show-shield) | Confirms visits by text so the truck never rolls to an empty house. |
-| **Paid** | [Tech checkout](https://futr.work/text-to-pay) | Sends a mobile payment link before the truck leaves. |
-| **Reviewed** | [Review booster](https://futr.work/review-booster) | Asks happy customers for a Google review after the job. |
-| **Rebooked** | [Reactivation](https://futr.work/database-reactivation) | Brings past customers back for the next season. |
+**The parts:** [Voice receptionist](https://futr.work/voice-receptionist) · [Missed-call text-back](https://futr.work/missed-call-textback) · [Website chat](https://futr.work/webchat-to-sms) · [No-show shield](https://futr.work/no-show-shield) · [Tech checkout](https://futr.work/text-to-pay) · [Review booster](https://futr.work/review-booster) · [Reactivation](https://futr.work/database-reactivation)
 
 You keep your number, your calendar (Google or Outlook), your Stripe account and your people. Your dispatcher still decides every callout. Refunds and messages to many customers wait for your OK in one approvals inbox, on your phone, Slack or Telegram. Every Monday you get one number: calls answered, jobs booked, money collected, customers rebooked.
 
