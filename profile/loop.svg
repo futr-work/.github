@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10z" fill="#FFB800"/></marker></defs>
+  <rect width="1280" height="300" rx="16" fill="#050505"/>
+  <text x="64" y="52" fill="#8a8f98" font-size="13" font-family="ui-monospace,Menlo,monospace" letter-spacing="1.5">ONE CUSTOMER RECORD · SEVEN PARTS · ONE LOOP</text>
+  <g font-size="14">
+    <g transform="translate(64,80)"><rect width="200" height="152" rx="12" fill="#0d0d0f" stroke="#2a2a2e"/><text x="20" y="38" fill="#FFB800" font-family="ui-monospace,Menlo,monospace" font-size="12">01</text><text x="20" y="66" fill="#fff" font-size="22" font-weight="600">Answered</text><text x="20" y="94" fill="#a1a6ae">Voice receptionist</text><text x="20" y="114" fill="#a1a6ae">Missed-call text-back</text><text x="20" y="134" fill="#a1a6ae">Website chat</text></g>
+    <g transform="translate(302,80)"><rect width="200" height="152" rx="12" fill="#0d0d0f" stroke="#2a2a2e"/><text x="20" y="38" fill="#FFB800" font-family="ui-monospace,Menlo,monospace" font-size="12">02</text><text x="20" y="66" fill="#fff" font-size="22" font-weight="600">Booked</text><text x="20" y="94" fill="#a1a6ae">No-show shield</text></g>
+    <g transform="translate(540,80)"><rect width="200" height="152" rx="12" fill="#0d0d0f" stroke="#2a2a2e"/><text x="20" y="38" fill="#FFB800" font-family="ui-monospace,Menlo,monospace" font-size="12">03</text><text x="20" y="66" fill="#fff" font-size="22" font-weight="600">Paid</text><text x="20" y="94" fill="#a1a6ae">Tech checkout</text></g>
+    <g transform="translate(778,80)"><rect width="200" height="152" rx="12" fill="#0d0d0f" stroke="#2a2a2e"/><text x="20" y="38" fill="#FFB800" font-family="ui-monospace,Menlo,monospace" font-size="12">04</text><text x="20" y="66" fill="#fff" font-size="22" font-weight="600">Reviewed</text><text x="20" y="94" fill="#a1a6ae">Review booster</text></g>
+    <g transform="translate(1016,80)"><rect width="200" height="152" rx="12" fill="#0d0d0f" stroke="#FFB800" stroke-opacity=".6"/><text x="20" y="38" fill="#FFB800" font-family="ui-monospace,Menlo,monospace" font-size="12">05</text><text x="20" y="66" fill="#fff" font-size="22" font-weight="600">Rebooked</text><text x="20" y="94" fill="#a1a6ae">Reactivation</text></g>
+  </g>
+  <g stroke="#FFB800" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M268 150H296"/><path d="M506 150H534"/><path d="M744 150H772"/><path d="M982 150H1010"/></g>
+  <path d="M1116 236V262H164V240" stroke="#FFB800" stroke-opacity=".55" stroke-width="2" stroke-dasharray="4 6" fill="none" marker-end="url(#a)"/>
+  <text x="640" y="288" fill="#8a8f98" font-size="13" text-anchor="middle">Back for the next season. Refunds and mass texts wait for your OK.</text>
+</svg>

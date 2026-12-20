@@ -1,6 +1,4 @@
-# futr.work
-
-**The front office that runs itself, for home service businesses.**
+[![futr.work: the front office that runs itself, for home service businesses](https://raw.githubusercontent.com/futr-work/.github/main/profile/hero.svg)](https://futr.work)
 
 Every call answered, booked, paid, reviewed and rebooked, on the phone number, calendar and Stripe account you already have.
 
@@ -9,6 +7,8 @@ Every call answered, booked, paid, reviewed and rebooked, on the phone number, c
 ## One system, seven parts
 
 Built for service and emergency trades with technicians in the home: HVAC, plumbing, electrical, roofing, garage doors, pest control. Each part handles one stage of the loop, and all of them share one customer record, so each part knows what the others did.
+
+[![The loop: Answered, Booked, Paid, Reviewed, Rebooked](https://raw.githubusercontent.com/futr-work/.github/main/profile/loop.svg)](https://futr.work/pods)
 
 | Stage | Part | What it does |
 | --- | --- | --- |
