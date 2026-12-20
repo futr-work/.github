@@ -20,11 +20,11 @@
     <rect width="356" height="236" rx="14" fill="#0d0d0f" stroke="#2a2a2e"/>
     <text x="22" y="34" fill="#8a8f98" font-family="ui-monospace,Menlo,monospace" font-size="12" letter-spacing="1">SUN 2:13 AM · 6°F · FURNACE OUT</text>
     <g fill="#fff">
-      <circle cx="30" cy="68" r="5" fill="#FFB800"/><text x="46" y="73">Call answered, emergency flagged</text>
-      <circle cx="30" cy="102" r="5" fill="#FFB800"/><text x="46" y="107">Tech booked for 7:30 AM</text>
-      <circle cx="30" cy="136" r="5" fill="#FFB800"/><text x="46" y="141">$420 paid on site by text</text>
-      <circle cx="30" cy="170" r="5" fill="#FFB800"/><text x="46" y="175">5-star review on Google</text>
-      <circle cx="30" cy="204" r="5" fill="#3a3d44"/><text x="46" y="209" fill="#8a8f98">Fall tune-up rebooked</text>
+      <circle cx="30" cy="68" r="5" fill="#FFB800"/><text x="46" y="73">Call answered on the second ring</text>
+      <circle cx="30" cy="102" r="5" fill="#FFB800"/><text x="46" y="107">Tech Luis arriving 3:05 AM</text>
+      <circle cx="30" cy="136" r="5" fill="#FFB800"/><text x="46" y="141">$689 paid before Luis left</text>
+      <circle cx="30" cy="170" r="5" fill="#FFB800"/><text x="46" y="175">5 stars on Google, names Luis</text>
+      <circle cx="30" cy="204" r="5" fill="#3a3d44"/><text x="46" y="209" fill="#8a8f98">Plan offer waiting for your OK</text>
     </g>
     <path d="M30 73V199" stroke="#FFB800" stroke-opacity=".35" stroke-dasharray="2 4"/>
   </g>
