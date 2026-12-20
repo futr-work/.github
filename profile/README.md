@@ -1,55 +1,52 @@
-[![futr.work — One fleet. Twelve AI pods for intake, sales, growth and operations.](https://raw.githubusercontent.com/futr-work/.github/main/profile/pod-fleet.png)](https://futr.work/pods)
+# futr.work
 
-<p align="center"><a href="https://futr.work/pods"><strong>Explore all 12 pods</strong></a> &nbsp; · &nbsp; <a href="https://futr.work/activity">See live activity</a> &nbsp; · &nbsp; <a href="https://futr.work/#pricing">Managed plans</a> &nbsp; · &nbsp; <a href="https://github.com/futr-work/factory-pods">Open-source toolkit</a></p>
+**The front office that runs itself, for home service businesses.**
 
-## What work would you hand off?
+Every call answered, booked, paid, reviewed and rebooked, on the phone number, calendar and Stripe account you already have.
 
-An unanswered inquiry, a deposit you’re still chasing, a checkout form that quietly broke. **Futr Work gives businesses a dedicated software worker, called a pod, for each of these jobs.** Run one on its own or connect several to the phones, calendars, payment tools, and team channels you already use.
+<p align="center"><a href="https://futr.work/#watch"><strong>Watch one job go through</strong></a> &nbsp; · &nbsp; <a href="https://futr.work/pods">See the parts</a> &nbsp; · &nbsp; <a href="https://futr.work/#pricing">Pricing</a> &nbsp; · &nbsp; <a href="https://github.com/futr-work/shipyard">Open source</a></p>
 
-![How a pod works. A business event triggers a specific task and produces a result your team can act on.](https://raw.githubusercontent.com/futr-work/.github/main/profile/pod-workflow.png)
+## One system, seven parts
 
-## Find a pod for your team
+Built for service and emergency trades with technicians in the home: HVAC, plumbing, electrical, roofing, garage doors, pest control. Each part handles one stage of the loop, and all of them share one customer record, so each part knows what the others did.
 
-| Intake & customer conversations | What it does |
+| Stage | Part | What it does |
+| --- | --- | --- |
+| **Answered** | [Voice receptionist](https://futr.work/voice-receptionist) | Answers calls, qualifies the lead and books it on your calendar. |
+| | [Missed-call text-back](https://futr.work/missed-call-textback) | Texts the caller back when nobody can pick up. |
+| | [Website chat](https://futr.work/webchat-to-sms) | Moves a website question into a text conversation the visitor can continue later. |
+| **Booked** | [No-show shield](https://futr.work/no-show-shield) | Confirms visits by text so the truck never rolls to an empty house. |
+| **Paid** | [Tech checkout](https://futr.work/text-to-pay) | Sends a mobile payment link before the truck leaves. |
+| **Reviewed** | [Review booster](https://futr.work/review-booster) | Asks happy customers for a Google review after the job. |
+| **Rebooked** | [Reactivation](https://futr.work/database-reactivation) | Brings past customers back for the next season. |
+
+You keep your number, your calendar (Google or Outlook), your Stripe account and your people. Your dispatcher still decides every callout. Refunds and messages to many customers wait for your OK in one approvals inbox, on your phone, Slack or Telegram. Every Monday you get one number: calls answered, jobs booked, money collected, customers rebooked.
+
+## Pricing
+
+**$349 a month for all seven parts**, after a 14-day free trial. Any single part is $99 a month with the same trial. No contract, no setup fee, no per-user fees. [Start a free trial](https://futr.work/#pricing).
+
+Not a home service shop? [Speed-to-Lead](https://futr.work/speed-to-lead), [Checkout & Form Sentry](https://futr.work/checkout-sentry), [Content Creator & Growth](https://futr.work/content-creator), [Authority SEO](https://futr.work/authority-seo) and [Model Governor](https://futr.work/model-governor) run on their own. See [industries](https://futr.work/for) and [comparisons](https://futr.work/compare).
+
+## Built in the open
+
+The rules the system runs by are public. It's built with Shipyard, our open-source standard for AI that does real work. Because the rules are written down where anyone can check them, nobody (including us) can change them quietly.
+
+| Repo | What it is |
 | --- | --- |
-| [Voice Receptionist](https://futr.work/voice-receptionist) | Answers callers’ questions and books appointments on your calendar. |
-| [Missed-Call Text-Back](https://futr.work/missed-call-textback) | Texts a caller when your line is busy and asks what they need. |
-| [Webchat-to-SMS](https://futr.work/webchat-to-sms) | Moves a website question into a text conversation the visitor can continue after leaving the page. |
+| [**shipyard**](https://github.com/futr-work/shipyard) | Open standard and zero-dependency `sy` CLI for building and launching autonomous AI workers: five fail-closed gates, cross-family verification, SQLite logbook. MIT. |
+| [**shipbroker**](https://github.com/futr-work/shipbroker) | The `ship.yaml` schema and validator behind the [Shipbroker directory](https://ships.futr.work) of ready-made workers. |
+| [**factory-pods**](https://github.com/futr-work/factory-pods) | TypeScript toolkit for autonomous edge workers on Cloudflare Workers with D1 state and an MCP interface. |
+| [**worldview**](https://github.com/futr-work/worldview) | Map any dev stack, server fleet or agent ecosystem into a read-only 3D and 2D atlas. |
 
-| Sales & scheduling | What it does |
-| --- | --- |
-| [Speed-to-Lead](https://futr.work/speed-to-lead) | Responds to a new form inquiry and connects the prospect with a sales rep. |
-| [No-Show Shield](https://futr.work/no-show-shield) | Lets customers confirm or reschedule an appointment by replying to a text. |
-| [Database Reactivation](https://futr.work/database-reactivation) | Follows up with past inquiries and identifies people who are ready to book. |
-
-| Marketing & visibility | What it does |
-| --- | --- |
-| [Content Creator & Growth](https://futr.work/content-creator) | Turns project wins into social posts and articles for your team to approve. |
-| [Google Review Booster](https://futr.work/review-booster) | Invites customers to review your business after a completed job or payment. |
-| [Authority SEO](https://futr.work/authority-seo) | Checks sitemaps and crawler access so your team can fix pages that search engines can’t reach. |
-
-| Payments & operations | What it does |
-| --- | --- |
-| [Text-to-Pay & Deposit Collector](https://futr.work/text-to-pay) | Sends customers a mobile payment link for a deposit or outstanding invoice. |
-| [Checkout & Form Sentry](https://futr.work/checkout-sentry) | Tests checkout and lead forms, then alerts your team when a submission fails. |
-| [Model Governor](https://futr.work/model-governor) | Tracks AI usage and costs, and switches providers when a model hits a rate limit. |
-
-## See a pod at work
-
-Try a customer conversation in the [interactive simulator](https://futr.work/#reception). To see an operational pod running on Futr Work’s own site, open the [live crawler activity view](https://futr.work/activity).
-
-## Run it your way
-
-**For business teams.** Choose a managed pod for one workflow or a fleet for several. [Compare plans and hosting](https://futr.work/#pricing).
-
-**For developers.** [Factory Pods](https://github.com/futr-work/factory-pods) is the open-source TypeScript toolkit for building your own workers on Cloudflare. Scaffold a starter, install its dependencies, create its local database tables, and run it:
+Building for the trades yourself? Start here:
 
 ```sh
-npm create @futr-work/factory-pod@latest my-worker
-cd my-worker
-npm install
-npx wrangler d1 execute DB --local --file=schema.sql
-npm run dev
+git clone https://github.com/futr-work/shipyard
 ```
 
-[Browse reference implementations](https://github.com/futr-work/factory-pods/tree/main/pods) · [Read the pod contract](https://github.com/futr-work/factory-pods/blob/main/docs/pod-contract.md) · [View the catalog as JSON](https://futr.work/api/pods)
+Run your workers on [Managed Harbor](https://app.futr.work), or browse ready-made ones on [Shipbroker](https://ships.futr.work).
+
+---
+
+[futr.work](https://futr.work) · [Guides](https://futr.work/blog) · [contact@futr.work](mailto:contact@futr.work)
